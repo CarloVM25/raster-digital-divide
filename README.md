@@ -124,7 +124,11 @@ All outputs are written to `output/` automatically.
 
 ## Key Findings
 
-The Cusco metropolitan valley concentrates the highest nighttime luminosity and the best mobile coverage, placing it firmly in the **Urban Connected** class; however, IBD values in peri-urban fringes reveal a coverage deficit where economic activity is not matched by connectivity infrastructure. The vast majority of the region's territory — particularly the high-altitude altiplano south of the city and the remote valleys to the north — falls into the **Critical Divide** class, with both VNL and connectivity near zero, indicating structural double exclusion from the digital economy. The Welch t-test and Cohen's d confirm a statistically large separation between the Urban Connected and Critical Divide classes on both dimensions, validating the spatial polarization identified visually in the dashboard.
+- **Urban concentration with a connectivity lag (Urban Divide — Class 2):** The Cusco metropolitan valley holds the highest nighttime luminosity in the region, yet IBD values in peri-urban fringes are consistently positive (VNL > Connectivity), signalling that economic activity is outpacing mobile infrastructure rollout — an actionable gap for targeted tower deployment.
+
+- **Structural double exclusion across most of the territory (Critical Divide — Class 4):** The majority of pixels in the region fall into Class 4 (low VNL and low connectivity), concentrated in the high-altitude altiplano and remote inter-Andean valleys. EDT values approach 1 in these zones, confirming that populations there are excluded on both the electrification and connectivity dimensions simultaneously.
+
+- **Sharp spatial polarization validated statistically:** The IBD index separates cleanly into negative values for Rural Connected corridors (Class 3 — existing coverage without matching economic density) and strongly positive values for Urban Divide zones (Class 2). The Welch t-test between Class 1 (Urban Connected) and Class 4 (Critical Divide) returns a large Cohen's d on both VNL and connectivity, confirming that the four-class map reflects a statistically robust structural divide rather than noise.
 
 ---
 
