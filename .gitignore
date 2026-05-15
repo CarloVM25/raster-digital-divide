@@ -1,0 +1,15 @@
+# Raster data (large files)
+data/*.tif
+data/*.tiff
+
+# Keep output/ tracked
+!output/
+!output/**
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
